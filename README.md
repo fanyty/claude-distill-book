@@ -1,3 +1,5 @@
+
+
 # claude-distill-book
 
 将 PDF 书籍蒸馏为 [Claude Code](https://code.claude.com/) Skill 的元技能（meta-skill）。
@@ -32,7 +34,7 @@ cp -r claude-distill-book/distill-book ~/.claude/skills/
 或直接引用：
 
 ```
-请用 distill-book 技能把 ~/Downloads/book.pdf 蒸馏成 skill
+请用 distill-book 技能把 ~/Downloads/book.pdf 蒸馏成 skill，名称为 my-domain
 ```
 
 ## 目录结构
